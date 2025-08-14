@@ -1,0 +1,33 @@
+:root {
+	--gruv-bg: #282828;
+	--gruv-bg2: #504945;
+	--gruv-fg: #ebdbb2;
+	--gruv-fg2: #d5c4a1;
+}
+
+
+* {
+  color: var(--gruv-fg);
+	background-color: var(--gruv-bg);
+}
+
+a {
+  color: var(--gruv-fg2);
+}
+
+#title {
+	text-align: center;
+	margin: 0;
+}
+
+#title p {
+	color: var(--gruv-fg2);
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+hr {
+	border-color: var(--gruv-bg2);
+}

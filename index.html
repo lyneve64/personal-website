@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lyneve's website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+	<div id="title">
+  	<h1>lyneve's website</h1>
+		<p id="motd">MOTD COULD NOT LOAD</p>
+	</div>
+
+	<hr>
+
+	<div id="projects">
+		<h2>PROJECTS:</h2>
+			<ul>
+      	<li>defensegame - <a href="https://github.com/lyneve64/defensegame">source</a></li>
+      	<li>INCREMENTAL GAME - <a href="https://github.com/lyneve64/incremental">source</a>, <a href="https://lyneve64.github.io/incremental">play it</a></li>
+      </ul>
+  </div>
+
+  <script>
+		var motd = [
+			"I love milfs :3",
+			"Frameworks suck, pure html on top.",
+			"Long live Terry Davis"
+		]
+		function randomizeMotd() {
+    	var motd_selector = Math.floor(Math.random() * motd.length);
+			document.getElementById("motd").textContent = motd[motd_selector];
+		}
+
+		document.getElementById("motd").addEventListener("click", randomizeMotd);
+		randomizeMotd();
+  </script>
+</body>
+
+</html>
